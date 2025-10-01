@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Travel Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2 class="logo">🌍 Travel Explorer</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Explore</a></li>
+                <li><a href="#weather">Weather</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Discover Your Next Destination</h1>
+            <p>Search for cities and explore beautiful places with live weather updates.</p>
+            <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Weather Search -->
+    <section id="weather" class="weather-section">
+        <h2>Check Weather</h2>
+        <input type="text" id="cityInput" placeholder="Enter a city...">
+        <button onclick="getWeather()">Search</button>
+        <div id="weatherResult"></div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+                <h3>Paris</h3>
+                <p>Experience the city of love, lights, and timeless beauty.</p>
+                <a href="destination-paris.html" class="btn">Explore</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali">
+                <h3>Bali</h3>
+                <p>Relax in tropical paradise with beautiful beaches & culture.</p>
+                <a href="destination-bali.html" class="btn">Explore</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b" alt="New York">
+                <h3>New York</h3>
+                <p>The city that never sleeps with skyscrapers and culture.</p>
+                <a href="destination-newyork.html" class="btn">Explore</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="London">
+                <h3>London</h3>
+                <p>A vibrant mix of history, culture, and modern attractions.</p>
+                <a href="destination-london.html" class="btn">Explore</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" alt="Dubai">
+                <h3>Dubai</h3>
+                <p>Luxury, skyscrapers, and desert adventures in the UAE.</p>
+                <a href="destination-dubai.html" class="btn">Explore</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" alt="Maldives">
+                <h3>Maldives</h3>
+                <p>Crystal clear waters, white sandy beaches, and luxury resorts.</p>
+                <a href="destination-maldives.html" class="btn">Explore</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you! Reach out with any questions or travel plans.</p>
+
+        <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>📍 <strong>MG Road, Bengaluru, Karnataka, India</strong></p>
+                <p>📧 <strong>travel.explorer@email.com</strong></p>
+                <p>📞 <strong>+91 98765 43210</strong></p>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Travel Explorer | Made with ❤️</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="overlay" class="overlay" aria-hidden="true"></div>
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button id="modalClose" class="modal-close" aria-label="Close" type="button">&times;</button>
+        <h3 id="modalTitle">✅ Message Sent!</h3>
+        <p>Your message has been sent successfully. We’ll get back to you soon!</p>
+        <div class="modal-actions">
+            <button id="modalOk" class="btn primary" type="button">Okay</button>
+            <button id="modalCancel" class="btn ghost" type="button">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
